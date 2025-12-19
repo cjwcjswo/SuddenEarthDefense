@@ -1,0 +1,59 @@
+{
+  "unit_visuals": [
+    {
+      "unit_id": 1001,
+      "name": "백수",
+      "skins": [
+        {
+          "skin_id": "DEFAULT",
+          "name": "기본",
+          "is_default": true,
+          "portrait_path": "Sprites/Portraits/1001_Default",
+          "models": {
+            "1": "Prefabs/Units/1001/1001_Default_T1",
+            "2": "Prefabs/Units/1001/1001_Default_T2",
+            "3": "Prefabs/Units/1001/1001_Default_T3"
+          },
+          "projectile": "Prefabs/VFX/Arrow_Basic"
+        }
+      ]
+    },
+    {
+      "unit_id": 1002,
+      "name": "김병장",
+      "skins": [
+        {
+          "skin_id": "DEFAULT",
+          "name": "기본",
+          "is_default": true,
+          "portrait_path": "Sprites/Portraits/1002_Default",
+          "models": {
+            "1": "Prefabs/Units/1002/Default_T1",
+            "2": "Prefabs/Units/1002/Default_T2",
+            "3": "Prefabs/Units/1002/Default_T3"
+          },
+          "projectile": "Prefabs/VFX/Bullet_Basic"
+        }
+      ]
+    },
+    {
+      "unit_id": 1003,
+      "name": "마법사",
+      "skins": [
+        {
+          "skin_id": "DEFAULT",
+          "name": "기본",
+          "is_default": true,
+          "portrait_path": "Sprites/Portraits/1003_Default",
+          "models": {
+            "1": "Prefabs/Units/1003/Default_T1",
+            "2": "Prefabs/Units/1003/Default_T2",
+            "3": "Prefabs/Units/1003/Default_T3"
+          },
+          "projectile": "Prefabs/VFX/Magic_Missile"
+        }
+      ]
+    }
+  ]
+}
+

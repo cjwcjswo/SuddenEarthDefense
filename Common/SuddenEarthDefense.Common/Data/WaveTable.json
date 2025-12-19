@@ -1,0 +1,26 @@
+{
+  "waves": [
+    {
+      "wave_number": 1,
+      "spawn_interval": 0.5,
+      "monster_data_ids": [1001],
+      "spawn_counts": [50],
+      "is_boss_wave": false
+    },
+    {
+      "wave_number": 2,
+      "spawn_interval": 0.4,
+      "monster_data_ids": [1001],
+      "spawn_counts": [60],
+      "is_boss_wave": false
+    },
+    {
+      "wave_number": 10,
+      "spawn_interval": 1.0,
+      "monster_data_ids": [2001],
+      "spawn_counts": [1],
+      "is_boss_wave": true
+    }
+  ]
+}
+

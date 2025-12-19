@@ -1,0 +1,78 @@
+[
+  {
+    "id": 1001,
+    "name": "백수",
+    "cost": 1,
+    "base_hp": 600,
+    "base_ad": 50,
+    "attack_speed": 0.7,
+    "attack_range": 4,
+    "base_ap": 100.0,
+    "base_crit_rate": 0.25,
+    "base_crit_dmg": 1.5,
+    "base_dmg_amp": 0.0,
+    "base_penetration": 0.0,
+    "base_max_mp": 60.0
+  },
+  {
+    "id": 2001,
+    "name": "교통순경",
+    "cost": 2,
+    "base_hp": 800,
+    "base_ad": 60,
+    "attack_speed": 0.8,
+    "attack_range": 2,
+    "base_ap": 100.0,
+    "base_crit_rate": 0.25,
+    "base_crit_dmg": 1.5,
+    "base_dmg_amp": 0.0,
+    "base_penetration": 0.0,
+    "base_max_mp": 60.0
+  },
+  {
+    "id": 3001,
+    "name": "펜싱선수",
+    "cost": 3,
+    "base_hp": 1000,
+    "base_ad": 80,
+    "attack_speed": 1.0,
+    "attack_range": 2,
+    "base_ap": 100.0,
+    "base_crit_rate": 0.25,
+    "base_crit_dmg": 1.5,
+    "base_dmg_amp": 0.0,
+    "base_penetration": 0.0,
+    "base_max_mp": 60.0
+  },
+  {
+    "id": 4001,
+    "name": "노가다십장",
+    "cost": 4,
+    "base_hp": 1500,
+    "base_ad": 70,
+    "attack_speed": 0.6,
+    "attack_range": 1,
+    "base_ap": 100.0,
+    "base_crit_rate": 0.25,
+    "base_crit_dmg": 1.5,
+    "base_dmg_amp": 0.0,
+    "base_penetration": 0.0,
+    "base_max_mp": 60.0
+  },
+  {
+    "id": 5001,
+    "name": "특수요원",
+    "cost": 5,
+    "base_hp": 1200,
+    "base_ad": 100,
+    "attack_speed": 0.9,
+    "attack_range": 5,
+    "base_ap": 100.0,
+    "base_crit_rate": 0.25,
+    "base_crit_dmg": 1.5,
+    "base_dmg_amp": 0.0,
+    "base_penetration": 0.0,
+    "base_max_mp": 60.0
+  }
+]
+

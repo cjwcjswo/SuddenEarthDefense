@@ -1,0 +1,33 @@
+{
+  "monsters": [
+    {
+      "id": 1001,
+      "name": "슬라임",
+      "base_hp": 100,
+      "speed": 2.0,
+      "defense": 0.0,
+      "base_def": 0.0,
+      "base_mr": 0.0,
+      "base_tenacity": 0.0,
+      "gold_reward": 10,
+      "model_id": "Monster_Slime",
+      "is_boss": false,
+      "spawn_wave": 0
+    },
+    {
+      "id": 2001,
+      "name": "킹 슬라임",
+      "base_hp": 50000,
+      "speed": 1.5,
+      "defense": 0.1,
+      "base_def": 10.0,
+      "base_mr": 10.0,
+      "base_tenacity": 0.5,
+      "gold_reward": 1000,
+      "model_id": "Monster_KingSlime",
+      "is_boss": true,
+      "spawn_wave": 10
+    }
+  ]
+}
+
